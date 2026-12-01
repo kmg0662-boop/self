@@ -1,0 +1,4 @@
+.env
+.kisbot/
+__pycache__/
+*.pyc
